@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111e" />
+    <meta name="description" content="Un mapa mundial de solidaridad. No devuelvas el favor. Pásalo adelante." />
+    <title>CADENA DE FAVORES — Un mapa mundial de solidaridad</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Cadena de Favores, inicio">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-name">CADENA <b>DE FAVORES</b></span>
+        </a>
+        <div class="motto">No devuelvas el favor. <span>Pásalo adelante.</span></div>
+        <div class="live-state"><i></i><span id="connection-label">CONECTANDO</span></div>
+      </header>
+      <main>
+        <section class="map-shell" aria-label="Mapa mundial interactivo de favores">
+          <div id="map"></div>
+          <div class="map-vignette"></div>
+          <div class="map-caption"><span class="caption-kicker">UN MOVIMIENTO, MILLONES DE POSIBILIDADES</span><span class="caption-line">La bondad no tiene fronteras.</span></div>
+          <div class="stats-panel" aria-live="polite">
+            <div class="stat"><span class="stat-label">FAVORES REALIZADOS</span><strong id="favor-count">—</strong></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><span class="stat-label">ZONAS ALCANZADAS</span><strong id="zone-count">—</strong></div>
+          </div>
+          <div class="map-controls-note"><span class="pulse-dot"></span> Explora el mapa · Acerca para descubrir cada zona</div>
+          <div class="empty-state" id="empty-state" hidden>
+            <span class="empty-orbit"><span></span></span>
+            <p class="empty-title">Todo empieza con un favor.</p>
+            <p class="empty-copy">Este mapa todavía no tiene favores registrados.<br />El primer punto puede aparecer en cualquier lugar del mundo.</p>
+          </div>
+          <div class="map-legend"><span class="legend-dot"></span> <span>FAVOR REGISTRADO</span></div>
+          <div class="map-attribution">© OpenStreetMap · © CARTO</div>
+        </section>
+      </main>
+      <footer class="footer"><span>CADENA DE FAVORES</span><span class="footer-center">Un pequeño gesto puede llegar muy lejos.</span><span class="privacy"><span class="lock">◆</span> DATOS ANÓNIMOS</span></footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
